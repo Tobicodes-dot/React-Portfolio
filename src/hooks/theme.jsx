@@ -15,6 +15,7 @@ const useDarkMode = () => {
 
         if (initialMode) {
             body.classList.add('dark-mode');
+            // eslint-disable-next-line react-hooks/set-state-in-effect
             setIsDarkMode(true);
         } else {
             body.classList.remove('dark-mode');
