@@ -3,7 +3,7 @@ export const PROFILE = {
   name: 'TobiCodes',
   email: 'hello@tobicodes.dev',
   cv: '#',
-  socials: [['GitHub', '#'], ['LinkedIn', '#'], ['X / Twitter', '#'], ['CV (PDF)', '#']],
+  socials: [['GitHub', 'https://github.com/Tobicodes-dot'], ['LinkedIn', '#'], ['X / Twitter', '#'], ['CV (PDF)', '#']],
 };
 
 export const NAV_LINKS = [['Work', '#work'], ['Stack', '#skills'], ['Path', '#path']];
@@ -35,9 +35,33 @@ export const STACK = [
   { title: 'DATA & DELIVERY', items: [['MySQL', 'Daily'], ['Git & GitHub', 'Daily'], ['Railway deploys', 'Regular'], ['Performance', 'Regular']] },
 ];
 
+
 export const PATH = [
-  { time: '2024 — NOW', title: 'Freelance web developer', text: 'Client sites, dashboards and internal tools — scoped, built, deployed and supported end to end.' },
-  { time: '2024 — NOW', title: 'BIT, university', text: 'Formal grounding in software, databases and systems alongside real shipped projects.' },
-  { time: '2025', title: 'Full-stack growth', text: 'Going deeper on Node.js and React to build modern full-stack products.' },
-  { time: 'NEXT', title: 'Your team.', text: 'Looking for a team where I can contribute fast, learn from strong engineers, and take real ownership.', next: true },
+  {
+    time: '2024',
+    title: 'AI Technologies Training Institute',
+    text: 'Completed technical training and earned a diploma, building an early foundation in software development and technology.'
+  },
+  {
+    time: '6 MONTHS',
+    title: 'Internship — Cocobase',
+    text: 'Completed a six-month internship at Cocobase, gaining practical exposure to professional software development.'
+  },
+  {
+    time: 'ONGOING',
+    title: 'Computer Science — Lincoln University',
+    text: 'Pursuing a degree in Computer Science, developing knowledge of programming, databases, software engineering and computing systems.'
+  },
+  {
+    time: 'CURRENT FOCUS',
+    title: 'Mobile & Software Development',
+    text: 'Developing with JavaScript and React Native, building practical software projects while strengthening my engineering fundamentals.'
+  },
+  {
+    time: 'NEXT',
+    title: 'Growing into DevOps',
+    text: 'Working towards a career in DevOps, exploring Linux, infrastructure, automation and deployment while continuing to build software.',
+    next: true
+  },
 ];
+
