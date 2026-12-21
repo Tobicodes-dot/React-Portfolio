@@ -23,8 +23,8 @@ function HireModal({ isOpen, onClose }) {
   };
   
   return (
-    <div id="hireModal" className="hire-modal">
-      <div className="hire-modal-content">
+    <div id="hireModal" className="hire-modal" onClick={onClose}>
+      <div className="hire-modal-content" onClick={(e) => e.stopPropagation()}>
         <span className="hire-close" onClick={onClose}>&times;</span>
         <h2>Hire Me</h2>
         <form id="hire-form" onSubmit={handleSubmit}>

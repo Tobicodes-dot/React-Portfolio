@@ -115,7 +115,7 @@ export function Logo() {
   return <svg viewBox="0 0 71 99" aria-hidden="true"><path fillRule="evenodd" d={LOGO_PATH} /></svg>;
 }
 
-export function Nav({ name, links }) {
+export function Nav({ name, links, onHireClick }) {
   const [sc, setSc] = useState(false);
   const [hide, setHide] = useState(false);
   const bar = useRef(null);
@@ -136,7 +136,7 @@ export function Nav({ name, links }) {
         <a className="logo" href="#top"><Logo />{name}</a>
         <nav>
           {links.map(([l, h]) => <a key={l} href={h}>{l}</a>)}
-          <Btn variant="sm" href="#contact">Hire me</Btn>
+          <Btn as="button" type="button" variant="sm" onClick={onHireClick}>Hire me</Btn>
         </nav>
       </header>
     </>

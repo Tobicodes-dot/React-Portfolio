@@ -104,6 +104,24 @@ html:has(.pf) body{background:#050505;margin:0}
 .pf .soc a:hover{color:var(--fg)}
 .pf .note{margin-top:22px;color:var(--g1);font-size:14px}
 .pf footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:26px var(--pad);border-top:1px solid var(--ln);color:var(--g1);font-size:13px}
+.pf .hire-modal{position:fixed;inset:0;z-index:95;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;justify-content:center;align-items:center;padding:20px}
+.pf .hire-modal-content{position:relative;background:var(--g2);color:var(--fg);border:1px solid var(--ln);padding:32px 28px;border-radius:20px;max-width:440px;width:100%;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.6);animation:hire-fadeIn .3s var(--out)}
+.pf .hire-modal-content h2{font-size:clamp(28px,4vw,36px);margin-bottom:20px}
+.pf .hire-close{position:absolute;top:14px;right:18px;font-size:1.8rem;line-height:1;cursor:pointer;color:var(--g1);transition:color .2s}
+.pf .hire-close:hover{color:var(--fg)}
+.pf #hire-form{display:flex;flex-direction:column;gap:12px}
+.pf #hire-form input,.pf #hire-form textarea{width:100%;padding:12px 14px;background:var(--bg);color:var(--fg);border:1px solid var(--ln);border-radius:10px;font-family:inherit;font-size:15px;outline:none;transition:border-color .2s}
+.pf #hire-form input:focus,.pf #hire-form textarea:focus{border-color:var(--fg)}
+.pf #hire-form input::placeholder,.pf #hire-form textarea::placeholder{color:var(--g1)}
+.pf #hire-form textarea{resize:vertical;min-height:110px}
+.pf .hire-submit-btn{margin-top:4px;padding:13px 20px;background:var(--fg);color:#000;border:1px solid var(--fg);border-radius:99px;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;transition:background .25s,border-color .25s}
+.pf .hire-submit-btn:hover{background:#d9d9d9;border-color:#d9d9d9}
+.pf .hire-or-section{margin-top:20px;padding-top:18px;border-top:1px solid var(--ln)}
+.pf .hire-or-section p{margin:0 0 10px;color:var(--g1);font-size:13px}
+.pf .hire-whatsapp-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:#25D366;color:#fff;border-radius:99px;text-decoration:none;font-weight:700;font-size:14px;transition:background .25s}
+.pf .hire-whatsapp-btn img{width:18px;height:18px}
+.pf .hire-whatsapp-btn:hover{background:#1DA851}
+@keyframes hire-fadeIn{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){.pf *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 .pf .w>span,.pf [data-r]{transform:none!important;opacity:1!important}
 .pf .cur{display:none!important}}

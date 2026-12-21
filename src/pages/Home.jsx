@@ -1,6 +1,8 @@
+import { useState } from 'react';
 import '../styles/portfolio.css';
 import { MARQUEE, NAV_LINKS, PATH, PROFILE, PROJECTS, STACK, STATS, WHY } from '../components/data';
 import { Btn, Cursor, CopyEmail, HeroField, Nav, ProjectCard, ReadyCtx, Reveal, Split, Stat, Timeline, useReadyState } from '../components/components';
+import HireModal from '../modals/hiremodal';
  
 /**
  * <Home /> — drop it anywhere. If it is wrapped in <TobiCodesLoader>, its animations
@@ -8,11 +10,13 @@ import { Btn, Cursor, CopyEmail, HeroField, Nav, ProjectCard, ReadyCtx, Reveal, 
  */
 export default function Home() {
   const ready = useReadyState();
+  const [hireOpen, setHireOpen] = useState(false);
   return (
     <ReadyCtx.Provider value={ready}>
       <div className="pf" id="top">
         <Cursor />
-        <Nav name={PROFILE.name} links={NAV_LINKS} />
+        <Nav name={PROFILE.name} links={NAV_LINKS} onHireClick={() => setHireOpen(true)} />
+        <HireModal isOpen={hireOpen} onClose={() => setHireOpen(false)} />
  
         <section className="hero">
           <HeroField />

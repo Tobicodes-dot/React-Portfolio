@@ -1,9 +1,9 @@
 // All placeholder content lives here. Edit this file, not the components.
 export const PROFILE = {
   name: 'TobiCodes',
-  email: 'hello@tobicodes.dev',
+  email: 'adurojamoyosoreoluwa@gmail.com',
   cv: '#',
-  socials: [['GitHub', 'https://github.com/Tobicodes-dot'], ['LinkedIn', '#'], ['X / Twitter', '#'], ['CV (PDF)', '#']],
+  socials: [['GitHub', 'https://github.com/Tobicodes-dot'], ['LinkedIn', 'https://linkedin.com/in/moyosore-oluwa-aduroja-b86a75385'], ['X / Twitter', 'https://x.com/tobicodess'], ['CV (PDF)', 'https://drive.google.com/file/d/1QwWKkHYpTkdEjqesMvxhcKUfRdKPMHMU/view?usp=sharing']],
 };
 
 export const NAV_LINKS = [['Work', '#work'], ['Stack', '#skills'], ['Path', '#path']];
@@ -31,7 +31,7 @@ export const PROJECTS = [
 
 export const STACK = [
   { title: 'BACKEND', items: [['Laravel', 'Daily'], ['PHP', 'Daily'], ['Node.js', 'Growing'], ['REST APIs', 'Daily']] },
-  { title: 'FRONTEND', items: [['React', 'Growing'], ['JavaScript', 'Daily'], ['Bootstrap', 'Daily'], ['Responsive CSS', 'Daily']] },
+  { title: 'FRONTEND', items: [['React', 'Growing'], ['JavaScript', 'Daily'], ['Tailwind', 'Daily'], ['Responsive CSS', 'Daily']] },
   { title: 'DATA & DELIVERY', items: [['MySQL', 'Daily'], ['Git & GitHub', 'Daily'], ['Railway deploys', 'Regular'], ['Performance', 'Regular']] },
 ];
 
