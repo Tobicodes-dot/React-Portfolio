@@ -27,7 +27,7 @@ export default function Home() {
               Full-stack developer working in <b>Laravel, PHP, React &amp; Node</b>. I turn messy requirements into clean, working products — and keep you updated while I do it.
             </Reveal>
             <Reveal className="cta" delay={0.65}>
-              <Btn variant="pri" href="#contact">Hire me →</Btn>
+              <Btn variant="pri" onClick={() => setHireOpen(true)}>Hire me →</Btn>
               <Btn href="#work">See my work</Btn>
               <Btn variant="ghost" href={PROFILE.cv}>Download CV</Btn>
             </Reveal>
