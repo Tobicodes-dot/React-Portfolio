@@ -24,7 +24,7 @@ export default function Home() {
             <Reveal as="p" className="pf-badge"><i />Available now — open to full-stack &amp; backend roles</Reveal>
             <Split as="h1" text="I build fast, reliable web apps that ship." />
             <Reveal as="p" className="sub" delay={0.5}>
-              Full-stack developer working in <b>Node, PHP, React &amp; Node</b>. I turn messy requirements into clean, working products — and keep you updated while I do it.
+              Full-stack developer working in <b>Node, PHP, React &amp; Laravel</b>. I turn messy requirements into clean, working products — and keep you updated while I do it.
             </Reveal>
             <Reveal className="cta" delay={0.65}>
               <Btn variant="pri" onClick={() => setHireOpen(true)}>Hire me →</Btn>
