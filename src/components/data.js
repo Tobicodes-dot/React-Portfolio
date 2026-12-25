@@ -1,3 +1,5 @@
+import dotFitnessImg from '../assets/dot-fitness.jpg';
+
 // All placeholder content lives here. Edit this file, not the components.
 export const PROFILE = {
   name: 'TobiCodes',
@@ -24,7 +26,7 @@ export const WHY = [
 ];
 
 export const PROJECTS = [
-  { no: '01', title: 'Project One', desc: 'A records platform that replaced spreadsheets with role-based dashboards and reports.', outcome: 'Outcome: cut weekly admin time by 60% (placeholder).', tags: ['Laravel', 'MySQL', 'Bootstrap'], demo: '#', code: '#' },
+  { no: '01', title: '.Fitness', image: dotFitnessImg, desc: 'a fitness web app that helps you train consistently.', outcome: 'Outcome: Start a guided workout, track your sessions and streaks, work towards weekly goals', tags: ['React', 'PostgreSQL', 'Node'], demo: 'https://dot-fitness.vercel.app', code: 'https://github.com/Tobicodes-dot/DOT-fitness' },
   { no: '02', title: 'Project Two', desc: 'A finance tracker with a REST API, secure auth, and a fast, mobile-first interface.', outcome: 'Outcome: deployed and used daily (placeholder).', tags: ['Node.js', 'REST API', 'React'], demo: '#', code: '#' },
   { no: '03', title: 'Project Three', desc: 'A client marketing site rebuilt for speed, accessibility, and conversions.', outcome: 'Outcome: Lighthouse 55 → 98 (placeholder).', tags: ['PHP', 'JavaScript', 'SEO'], demo: '#', code: '#' },
 ];

@@ -68,6 +68,9 @@ html:has(.pf) body{background:#050505;margin:0}
 .pf .pf-card:hover::before{opacity:1}
 .pf .shot{aspect-ratio:16/10;border-radius:14px;border:1px solid var(--ln);background:repeating-linear-gradient(135deg,#0c0c0c 0 14px,#111 14px 28px);display:grid;place-items:center;color:#555;font-size:12px;letter-spacing:.2em;position:relative;overflow:hidden}
 .pf .shot::after{content:"";position:absolute;inset:14px 14px auto;height:10px;border-bottom:1px solid #222}
+.pf .shot.has-img{background:#0c0c0c}
+.pf .shot.has-img::after{display:none}
+.pf .shot img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .pf .pf-card .meta{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
 .pf .pf-card .no{font-size:13px;color:var(--g1);letter-spacing:.14em}
 .pf .pf-card h3{font-size:clamp(28px,3.6vw,48px);margin:10px 0 14px}

@@ -194,7 +194,9 @@ export function ProjectCard({ p, delay = 0 }) {
   }, [ref]);
   return (
     <article ref={ref} data-r="" className={`pf-card${seen ? ' in' : ''}`} style={{ '--d': `${delay}s` }}>
-      <div className="shot">SCREENSHOT PLACEHOLDER</div>
+      <div className={`shot${p.image ? ' has-img' : ''}`}>
+        {p.image ? <img src={p.image} alt={`${p.title} screenshot`} /> : 'SCREENSHOT PLACEHOLDER'}
+      </div>
       <div className="meta">
         <div><span className="no">{p.no}</span><h3>{p.title}</h3><p>{p.desc}</p><p className="out">{p.outcome}</p></div>
         <div>
